@@ -1,0 +1,12 @@
+QUERY: empresas de logística São Paulo telefone site
+status 200
+---
+QUERY: empresas de logística São Paulo
+status 200
+---
+QUERY: transportadora São Paulo telefone
+status 200
+---
+QUERY: logística São Paulo empresas grandes
+status 200
+---
